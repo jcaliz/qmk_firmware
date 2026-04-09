@@ -80,15 +80,15 @@ const uint16_t PROGMEM keymaps[][MATRIX_ROWS][MATRIX_COLS] = {
         KC_GRV,   KC_EXLM,  KC_AT,    KC_HASH,  KC_PERC,  KC_LCBR,     KC_RCBR,  KC_AMPR,  KC_CIRC,  LSFT(KC_8),  KC_QUES, KC_BSPC,
         KC_DEL,   KC_QUOT,  KC_LPRN,  KC_RPRN,  KC_UNDS,  KC_MINS,     KC_DLR,   KC_EQUAL,   KC_LBRC,  KC_RBRC,     KC_SLSH,  KC_TRNS,
         KC_TRNS,  KC_PPLS,  KC_NO,    KC_NO,    ALGR(KC_N),    ALGR(KC_E),     KC_TILD,  KC_LT,    KC_GT,    KC_BSLS,     KC_PIPE,  KC_TRNS,
-        LCTL(KC_GRV),     KC_TRNS,  KC_TRNS,    MO(_SYSTEM),  KC_TRNS,    KC_TRNS,     KC_TRNS,  KC_TRNS,  KC_MNXT,  KC_VOLD,
+        LCTL(KC_GRV),     KC_TRNS,  KC_TRNS,    MO(_SYSTEM),  KC_TRNS,    KC_TRNS,     KC_TRNS,  KC_TRNS,  KC_MNXT,  KC_VOLD,  KC_TRNS
     ),
     
     [_RRAISE2] = LAYOUT(
 
         KC_CALC,   KC_NO,  KC_NO,    KC_NO,  KC_NO,  KC_NO,     KC_NO,  KC_NO,  KC_UP,  KC_NO,  KC_NO,  KC_BSPC,
-        KC_DEL,   KC_NO,  KC_NO,  KC_NO,  KC_NO,  KC_NO,     KC_NO,   KC_LEFT,   KC_DOWN,  KC_RIGHT,     KC_NO,  KC_NO,
-        KC_TRNS,   KC_NO,    KC_NO,    KC_NO,   KC_NO,     KC_NO,  KC_MPRV,    KC_MNXT,    KC_VOLD,     KC_VOLU, KC_MPLY, KC_NO,
-        KC_NO,     KC_TRNS,  KC_TRNS,  MO(_SYSTEM),  KC_TRNS,    KC_TRNS,     KC_TRNS,  KC_TRNS,  KC_MNXT,  KC_VOLD,
+        KC_DEL,   KC_NO,  KC_NO,  KC_NO,  KC_NO,  KC_NO,     KC_NO,   KC_LEFT,   KC_DOWN,  KC_RIGHT,     KC_NO,  DM_PLY1,
+        KC_TRNS,   KC_NO, DM_REC1,    DM_RSTP,    KC_NO,     KC_NO,  KC_MPRV,    KC_MNXT,    KC_VOLD,     KC_VOLU, KC_MPLY, KC_NO,
+        KC_NO,     KC_TRNS,  KC_TRNS,  MO(_SYSTEM),  KC_TRNS,    KC_TRNS,     KC_TRNS,  KC_TRNS,  KC_MNXT,  KC_VOLD,  KC_TRNS
     ),
 
     [_SYSTEM] = LAYOUT(
