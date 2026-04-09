@@ -50,6 +50,7 @@ enum my_keycodes {
     KC_CLOSE,
     TOGGLE_SO,
     KC_PRINT_KEYMAP_URL,
+    KC_CMD_ENTER
 };
 
 
@@ -86,7 +87,7 @@ const uint16_t PROGMEM keymaps[][MATRIX_ROWS][MATRIX_COLS] = {
     [_RRAISE2] = LAYOUT(
 
         KC_CALC,   KC_NO,  KC_NO,    KC_NO,  KC_NO,  KC_NO,     KC_NO,  KC_NO,  KC_UP,  KC_NO,  KC_NO,  KC_BSPC,
-        KC_DEL,   KC_NO,  KC_NO,  KC_NO,  KC_NO,  KC_NO,     KC_NO,   KC_LEFT,   KC_DOWN,  KC_RIGHT,     KC_NO,  DM_PLY1,
+        KC_DEL,   KC_NO,  KC_NO,  KC_NO,  KC_NO,  KC_NO,     KC_NO,   KC_LEFT,   KC_DOWN,  KC_RIGHT,     KC_CMD_ENTER,  DM_PLY1,
         KC_TRNS,   KC_NO, DM_REC1,    DM_RSTP,    KC_NO,     KC_NO,  KC_MPRV,    KC_MNXT,    KC_VOLD,     KC_VOLU, KC_MPLY, KC_NO,
         KC_NO,     KC_TRNS,  KC_TRNS,  MO(_SYSTEM),  KC_TRNS,    KC_TRNS,     KC_TRNS,  KC_TRNS,  KC_MNXT,  KC_VOLD,  KC_TRNS
     ),
@@ -210,6 +211,13 @@ bool process_record_user(uint16_t keycode, keyrecord_t *record) {
             }
             return false;
             break;
+        case KC_CMD_ENTER:
+            if (record->tap.count && record->event.pressed) {
+                tap_code16(LGUI(KC_ENTER));
+            } else if (record->event.pressed) {
+                tap_code16(LGUI(KC_ENTER));
+            }
+            return false;	
     }
     return true;
 }
